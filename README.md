@@ -9,7 +9,7 @@ frekuensi (20–300 Hz), potensiometer 2 mengatur amplitudo (0–100%),
 tombol menghidupkan/mematikan output.
 
 Video penjelasan (60 detik):
-link menyusul setelah upload
+https://youtube.com/shorts/-1Q18yf9O54
 
 ## Komponen
 
